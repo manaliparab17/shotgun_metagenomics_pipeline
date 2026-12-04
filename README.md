@@ -91,7 +91,6 @@ bash run_pipeline.sh
 The master script checks the required tools and input files before starting. It then runs each stage in sequence and stops if a required command fails. A log is saved in `Logs/`.
 
 ## Results
-
 The main results are saved in `Output/`:
 
 - Trimmed FASTQ files and fastp reports
@@ -100,21 +99,12 @@ The main results are saved in `Output/`:
 - HUMAnN gene-family and pathway tables
 
 ## Testing and limitations
-
 The scripts have been checked for Bash syntax errors and the workflow has been tested with mock versions of the bioinformatics commands and two synthetic paired-end samples. This checks that sample detection, stage order, file hand-offs, environment switching and error handling work as expected. It does not test the actual bioinformatics tools, database compatibility or biological results.
 
 A few things to keep in mind:
-
 - Samples are processed sequentially.
 - StrainPhlAn may not find eligible clades in every dataset. If none are found, the workflow moves on to HUMAnN.
 - For HUMAnN, the two trimmed read files are combined into one input file per sample.
 - Downloading sequencing data, installing software and databases, and downstream statistical analysis are outside the scope of this workflow.
 - Check the output files and software/database compatibility before using the results in a study.
 
-Please do not commit sequencing data, database files or personal machine paths to the repository.
-
-## Tools and documentation
-
-- [fastp](https://github.com/OpenGene/fastp)
-- [MetaPhlAn and StrainPhlAn](https://github.com/biobakery/MetaPhlAn)
-- [HUMAnN](https://github.com/biobakery/humann)
