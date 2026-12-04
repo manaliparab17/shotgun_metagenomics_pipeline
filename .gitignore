@@ -1,0 +1,12 @@
+# Do not commit sequencing input files or generated results.
+Input/*.fastq
+Input/*.fastq.gz
+Input/*.fq
+Input/*.fq.gz
+Output/
+Logs/
+
+# Common alignment/intermediate files
+*.sam
+*.sam.bz2
+*.bam
