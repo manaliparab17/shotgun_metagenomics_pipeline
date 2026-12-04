@@ -42,7 +42,7 @@ The pipeline is intended for Linux or Windows Subsystem for Linux (WSL). You wil
 Create two Conda environments, or update the environment names in `run_pipeline.sh` to match the ones on your computer:
 
 - **MetaPhlAn environment** (`metaphlan424_env` by default): fastp, MetaPhlAn, StrainPhlAn, `sample2markers.py` and `extract_markers.py`.
-- **HUMAnN environment** (`bio_pip_env` by default): HUMAnN.
+- **HUMAnN environment** (`humann4_env` by default): HUMAnN.
 
 You can see your Conda environment names with:
 
