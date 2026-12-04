@@ -111,10 +111,4 @@ A few things to keep in mind:
 - Downloading sequencing data, installing software and databases, and downstream statistical analysis are outside the scope of this workflow.
 - Check the output files and software/database compatibility before using the results in a study.
 
-Please do not commit sequencing data, database files or personal machine paths to the repository.
 
-## Tools and documentation
-
-- [fastp](https://github.com/OpenGene/fastp)
-- [MetaPhlAn and StrainPhlAn](https://github.com/biobakery/MetaPhlAn)
-- [HUMAnN](https://github.com/biobakery/humann)
